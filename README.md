@@ -6,7 +6,12 @@ A production-ready **Model Context Protocol (MCP) HTTP Streamable Server** that 
 [![Flask](https://img.shields.io/badge/flask-2.3+-green.svg)](https://flask.palletsprojects.com/)
 [![MCP Protocol](https://img.shields.io/badge/MCP-HTTP%20Streamable-orange.svg)](https://modelcontextprotocol.io)
 
+
 ## ✨ Key Features
+
+
+https://github.com/user-attachments/assets/cd94ab5a-cc64-401e-b242-939a5e871854
+
 
 | Feature | Benefit |
 |---------|---------|
